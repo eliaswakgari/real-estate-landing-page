@@ -1,0 +1,15 @@
+.filter {
+  display: flex;
+  gap: 12px;
+  padding: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.filter input,
+.filter select {
+  padding: 8px 12px;
+  font-size: 1rem;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+}

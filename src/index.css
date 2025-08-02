@@ -1,0 +1,63 @@
+ 
+/* File: real-estate-landing/src/styles/index.css */
+/* This file contains global styles for the real estate landing page */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fff;
+  color: #333;
+}
+
+h1, h2 {
+  margin-bottom: 0.5rem;
+}
+
+section {
+  padding: 2rem 1rem;
+}
+
+.properties {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.spinner {
+  width: 18px;
+  height: 18px;
+  border: 3px solid #fff;
+  border-top: 3px solid #333;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  display: inline-block;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .filter {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .properties {
+    grid-template-columns: 1fr;
+  }
+}
+.property-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  margin-top: 2rem;
+}

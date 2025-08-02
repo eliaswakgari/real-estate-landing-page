@@ -1,0 +1,106 @@
+.property-slider-wrapper {
+  position: relative;
+  padding: 2rem 1rem;
+  overflow: hidden;
+  background: #f7faff;
+}
+
+.slider-heading {
+  text-align: center;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #003366;
+}
+
+.slider-controls {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  transform: translateY(-50%);
+  padding: 0 1rem;
+  z-index: 10;
+}
+
+.scroll-btn {
+  background: #003366;
+  color: white;
+  border: none;
+  font-size: 1.5rem;
+  padding: 0.4rem 1rem;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.scroll-btn:hover {
+  background: #0055aa;
+}
+
+.property-slider {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  gap: 1.5rem;
+  padding: 1rem 0;
+}
+
+.card-wrapper {
+  flex: 0 0 calc(33.33% - 1rem); /* 3 per row */
+  scroll-snap-align: start;
+  display: flex;
+  justify-content: center;
+}
+
+.property-slider::-webkit-scrollbar {
+  height: 8px;
+}
+
+.property-slider::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
+
+/* Mobile: show only 1 per view */
+@media (max-width: 768px) {
+  .card-wrapper {
+    flex: 0 0 100%;
+  }
+
+  .slider-controls {
+    display: none;
+  }
+}
+.property-slider {
+  display: flex;
+  justify-content: center; /* ⬅️ Center the cards in container */
+  align-items: stretch;
+  gap: 2rem;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  padding: 2rem;
+}
+
+.card-wrapper {
+  flex: 0 0 30%; /* Show ~3 cards */
+  scroll-snap-align: start;
+  display: flex;
+  justify-content: center;
+}
+
+/* Responsive fallback for smaller devices */
+@media (max-width: 1024px) {
+  .card-wrapper {
+    flex: 0 0 45%;
+  }
+}
+
+@media (max-width: 768px) {
+  .card-wrapper {
+    flex: 0 0 100%;
+  }
+}
+
